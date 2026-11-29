@@ -4,5 +4,3 @@ out/
 .taste-skill/
 *.tsbuildinfo
 next-env.d.ts
-desktop.ini
-.DS_Store
